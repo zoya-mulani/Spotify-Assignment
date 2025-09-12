@@ -1,0 +1,146 @@
+/* Light Theme Styles */
+
+/* -------------------- Light Theme -------------------- */
+body.light-theme {
+  background: linear-gradient(135deg, #fdf6f0 0%, #e6f0ff 100%);
+  color: #111;
+}
+
+body.light-theme header {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+body.light-theme header.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+body.light-theme .logo-text {
+  background: linear-gradient(to right, #e91e63, #673ab7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+body.light-theme nav a {
+  color: #555;
+}
+
+body.light-theme nav a:hover,
+body.light-theme nav a.active {
+  color: #e91e63;
+}
+
+/* Light theme search bar */
+body.light-theme .search-wrapper {
+  background: rgba(0, 0, 0, 0.15); /* slightly darker for visibility */
+  border: 1px solid rgba(0, 0, 0, 0.2); /* subtle border */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* optional: soft shadow */
+}
+
+body.light-theme .search-input {
+  color: #111;
+  background: whitesmoke; /* keep input transparent */
+}
+
+body.light-theme .search-icon,
+body.light-theme .close-btn {
+  color: #111;
+}
+
+
+/* User controls */
+body.light-theme .theme-toggle {
+  color: #111;
+}
+
+body.light-theme .user-profile {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+body.light-theme .user-profile:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* Layout wrapper */
+body.light-theme .layout {
+  background: #f7f7f7;
+}
+
+/* Sidebar */
+body.light-theme .sidebar {
+  background-color: #fff;
+  color: #111;
+  overflow-y: hidden; /* no scroll */
+}
+
+body.light-theme .sidebar h2 {
+  color: #333;
+}
+
+body.light-theme .playlist span {
+  color: #444;
+}
+
+/* Main content */
+body.light-theme .main {
+  background: #f5f5f5;
+  color: #111;
+}
+
+body.light-theme .filters button {
+  background: #e0e0e0;
+  color: #111;
+}
+
+body.light-theme .filters button:hover {
+  background: #d0d0d0;
+}
+
+body.light-theme .card,
+body.light-theme .card11 {
+  background: #fff;
+  color: #111;
+}
+
+body.light-theme .card:hover,
+body.light-theme .card11:hover {
+  background: #f0f0f0;
+}
+
+/* Demo content */
+body.light-theme .demo-content h1 {
+  background: linear-gradient(to right, #673ab7, #e91e63);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+body.light-theme .demo-content p {
+  color: #333;
+}
+
+/* Small text in cards */
+body.light-theme .card p,
+body.light-theme .card11 p {
+  color: #555;
+}
+
+/* Responsive adjustments for light theme */
+@media (max-width: 768px) {
+  body.light-theme nav {
+    background: #fff;
+  }
+
+  body.light-theme nav ul li a {
+    color: #111;
+  }
+
+  body.light-theme nav ul li a.active {
+    color: #e91e63;
+  }
+}
+
+
+
+/* light theme end */
